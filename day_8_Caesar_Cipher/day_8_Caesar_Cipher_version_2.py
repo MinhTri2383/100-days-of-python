@@ -2,7 +2,7 @@ import string
 ALPHABET = string.ascii_uppercase
 alphabet = string.ascii_lowercase
 
-from day8_Caesar_Cipher_library import caesar_cipher_logo
+from day_8_Caesar_Cipher.day_8_Caesar_Cipher_library import caesar_cipher_logo
 print(caesar_cipher_logo)
 
 def encrypt(original_text, shift_amount):
